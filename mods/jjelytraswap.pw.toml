@@ -1,13 +1,13 @@
 name = "JJElytraSwap"
-filename = "JJElytraSwap-1.91.jar"
+filename = "jjelytraswap-fabric-2.4.0+26.1-dev.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/CanU29Ke/versions/Prqp7xxw/JJElytraSwap-1.91.jar"
+url = "https://cdn.modrinth.com/data/CanU29Ke/versions/sp9H6wOt/jjelytraswap-fabric-2.4.0%2B26.1-dev.jar"
 hash-format = "sha512"
-hash = "d73cf816671dda58dd9d7ea596781bc56e8e08ff75ac73ea9bae48eaef207b1b51bdcb86813581a7045b0438d273407877645036eee95e50d406b6ddea7e46e0"
+hash = "cb738ac66ce9a4f10ae391b3178d115c0fb503c148ef2b6d6844f9bdb00abab99f91df4c252c922237c1f2b94736ac34bcc9dffd83513fedf59e8539f7a00b18"
 
 [update]
 [update.modrinth]
 mod-id = "CanU29Ke"
-version = "Prqp7xxw"
+version = "sp9H6wOt"

@@ -1,13 +1,13 @@
 name = "ReplayMod"
-filename = "replaymod-1.21-2.6.28.jar"
+filename = "replaymod-26.1-2.6.28.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/Nv2fQJo5/versions/DKvQ3lQq/replaymod-1.21-2.6.28.jar"
+url = "https://cdn.modrinth.com/data/Nv2fQJo5/versions/5LxshONI/replaymod-26.1-2.6.28.jar"
 hash-format = "sha512"
-hash = "04b05bf704286f4ab3e974ca3c71ce218a5e05b89632c9c309a4d90769e1161b0fc335f8eb457327172a335792579ff43f13bcecd2e164a776115d2acd5cdb46"
+hash = "4ad55c41c7eb0ff8358dcc15f16c3ec5ce777bb50e0e5ff825a9ed7b73b2ce7c9f2df8ceac9ed26d6e3f2de6450d09fae602be438c6efd82e34e34ac9705ba22"
 
 [update]
 [update.modrinth]
 mod-id = "Nv2fQJo5"
-version = "DKvQ3lQq"
+version = "5LxshONI"
