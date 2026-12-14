@@ -1,13 +1,13 @@
 name = "MaLiLib"
-filename = "malilib-fabric-26.4-0.31.0.jar"
+filename = "malilib-fabric-1.19.2-0.13.0.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/GcWjdA9I/versions/gWgYWYFw/malilib-fabric-26.4-0.31.0.jar"
+url = "https://cdn.modrinth.com/data/GcWjdA9I/versions/M3rtbAPE/malilib-fabric-1.19.2-0.13.0.jar"
 hash-format = "sha512"
-hash = "c820c4c5e34fd23f3d5de9b430af9dc82318fbfa222fef773e588f48fb4f1eb553f6ca8fe963fd21a3529423d60b52d068fa1e56f7308aed335461b88a89f583"
+hash = "86ba0b260f845325a23f03140bc1ee0ebc1478ed6a9692ace22fafa9685b7c86ed789c618777131a6e3f50335df08c53b225d6f33a7cb246802df1c8c583bf8b"
 
 [update]
 [update.modrinth]
 mod-id = "GcWjdA9I"
-version = "gWgYWYFw"
+version = "M3rtbAPE"
