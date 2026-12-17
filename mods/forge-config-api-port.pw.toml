@@ -1,13 +1,13 @@
 name = "Forge Config API Port"
-filename = "forgeconfigapiport-v26.4.2-mc26.4.x+fabric.jar"
+filename = "ForgeConfigAPIPort-v8.0.3-1.20.1-Fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ohNO6lps/versions/SzVdWkgY/forgeconfigapiport-v26.4.2-mc26.4.x%2Bfabric.jar"
+url = "https://cdn.modrinth.com/data/ohNO6lps/versions/HvR3IdRE/ForgeConfigAPIPort-v8.0.3-1.20.1-Fabric.jar"
 hash-format = "sha512"
-hash = "547c98ad5a7bce92086c3bc2dff0cea331227fa856edfdc70a44e7ae49de95042c923d59a79d13ab9aa17de022b7d6dee9722b0cae5302ebb33aadfffd59c6a8"
+hash = "15144d6d7b74dfbe2eede6e3b0aa0c841670be1bd6121608bc28f3b1e46846ccd36b506060a081c988da96cf46fce8bf2e55601e3934b9a52d22dc2fa6cbfd32"
 
 [update]
 [update.modrinth]
 mod-id = "ohNO6lps"
-version = "SzVdWkgY"
+version = "HvR3IdRE"

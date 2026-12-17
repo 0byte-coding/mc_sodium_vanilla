@@ -1,13 +1,13 @@
 name = "MossyLib"
-filename = "MossyLib-2.1.0+26.4+fabric.jar"
+filename = "MossyLib-2.1.1+1.20.1+fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/ffLDUGbm/versions/jKC1gyCP/MossyLib-2.1.0%2B26.4%2Bfabric.jar"
+url = "https://cdn.modrinth.com/data/ffLDUGbm/versions/TcpgjRpP/MossyLib-2.1.1%2B1.20.1%2Bfabric.jar"
 hash-format = "sha512"
-hash = "f127ba85854472106adbc54e87413b09dd42bbaeeabeae7b50a54de7a3609b784e89f811715008597f22941047afd70569fdc7b0bbd229a7ba6876b935da26f8"
+hash = "6e7aff0a3d90a7bb772d83c809ddb9634a3785a81100f22b8e83c2d81c98a1d7c6a30789b4b04c1a0aa607d8ef27dda43c3f449ffd02b233388f4189006a6ca0"
 
 [update]
 [update.modrinth]
 mod-id = "ffLDUGbm"
-version = "jKC1gyCP"
+version = "TcpgjRpP"

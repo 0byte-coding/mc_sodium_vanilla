@@ -1,13 +1,13 @@
 name = "ClickThrough Plus"
-filename = "clickthrough-plus-3.6.6+26.3-fabric.jar"
+filename = "clickthrough-plus-fabric-3.5.0+1.20.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/fJi8nm80/versions/9tiMUGtS/clickthrough-plus-3.6.6%2B26.3-fabric.jar"
+url = "https://cdn.modrinth.com/data/fJi8nm80/versions/vQC1dZnk/clickthrough-plus-fabric-3.5.0%2B1.20.1.jar"
 hash-format = "sha512"
-hash = "0281e90b37a747ae86fbcf17d859ebaf2af72d32277e1b711c2d18b74b8f13cac69f23eac196202a6ef454de66405616ed5e61bf8c325109536cbc8009dbe262"
+hash = "b18acc163cfeee9b83d62a57c4c1f620767cb2f2f4d121b3d8732b718265e9fca640890e0ff9607c149f364b7438c67c6cea19116a8808a1fbd58cbf9f7fb2a1"
 
 [update]
 [update.modrinth]
 mod-id = "fJi8nm80"
-version = "9tiMUGtS"
+version = "vQC1dZnk"
