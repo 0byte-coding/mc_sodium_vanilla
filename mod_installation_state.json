@@ -76,11 +76,6 @@
       "method": "modrinth"
     },
     {
-      "identifier": "zoomify",
-      "category": "visual",
-      "method": "modrinth"
-    },
-    {
       "identifier": "xaeros-world-map",
       "category": "cheating",
       "method": "modrinth"
@@ -88,16 +83,6 @@
     {
       "identifier": "xaeros-minimap",
       "category": "cheating",
-      "method": "modrinth"
-    },
-    {
-      "identifier": "freecam",
-      "category": "cheating",
-      "method": "modrinth"
-    },
-    {
-      "identifier": "distanthorizons",
-      "category": "visual",
       "method": "modrinth"
     },
     {
@@ -128,11 +113,6 @@
     {
       "identifier": "no-chat-reports",
       "category": "useful",
-      "method": "modrinth"
-    },
-    {
-      "identifier": "moreculling",
-      "category": "optimization",
       "method": "modrinth"
     },
     {
@@ -180,16 +160,6 @@
       "method": "modrinth"
     },
     {
-      "identifier": "krypton",
-      "category": "optimization",
-      "method": "modrinth"
-    },
-    {
-      "identifier": "debugify",
-      "category": "optimization",
-      "method": "modrinth"
-    },
-    {
       "identifier": "clumps",
       "category": "optimization",
       "method": "modrinth"
@@ -201,11 +171,6 @@
     },
     {
       "identifier": "inventory-profiles-next",
-      "category": "cheating",
-      "method": "modrinth"
-    },
-    {
-      "identifier": "shulkerboxtooltip",
       "category": "cheating",
       "method": "modrinth"
     },
@@ -222,11 +187,6 @@
     {
       "identifier": "c2me-fabric",
       "category": "optimization",
-      "method": "modrinth"
-    },
-    {
-      "identifier": "ambientsounds",
-      "category": "useful",
       "method": "modrinth"
     },
     {
@@ -252,11 +212,6 @@
     {
       "identifier": "lmd",
       "category": "optimization",
-      "method": "modrinth"
-    },
-    {
-      "identifier": "invmove",
-      "category": "cheating",
       "method": "modrinth"
     },
     {
@@ -294,11 +249,6 @@
           "method": "modrinth"
         }
       ]
-    },
-    {
-      "identifier": "dripsounds",
-      "category": "visual",
-      "method": "modrinth"
     },
     {
       "identifier": "gamma-utils",
@@ -341,18 +291,8 @@
       "method": "modrinth"
     },
     {
-      "identifier": "borderless-fullscreen",
-      "category": "useful",
-      "method": "modrinth"
-    },
-    {
       "identifier": "clickthrough+",
       "category": "cheating",
-      "method": "modrinth"
-    },
-    {
-      "identifier": "ears",
-      "category": "visual",
       "method": "modrinth"
     },
     {
@@ -369,6 +309,24 @@
       "alternatives": []
     },
     {
+      "identifier": "zoomify",
+      "category": "visual",
+      "method": "modrinth",
+      "alternatives": []
+    },
+    {
+      "identifier": "freecam",
+      "category": "cheating",
+      "method": "modrinth",
+      "alternatives": []
+    },
+    {
+      "identifier": "distanthorizons",
+      "category": "visual",
+      "method": "modrinth",
+      "alternatives": []
+    },
+    {
       "identifier": "chest-tracker",
       "category": "cheating",
       "method": "modrinth",
@@ -378,6 +336,12 @@
           "method": "modrinth"
         }
       ]
+    },
+    {
+      "identifier": "moreculling",
+      "category": "optimization",
+      "method": "modrinth",
+      "alternatives": []
     },
     {
       "identifier": "memoryleakfix",
@@ -398,8 +362,20 @@
       "alternatives": []
     },
     {
+      "identifier": "krypton",
+      "category": "optimization",
+      "method": "modrinth",
+      "alternatives": []
+    },
+    {
       "identifier": "enchantment-descriptions",
       "category": "visual",
+      "method": "modrinth",
+      "alternatives": []
+    },
+    {
+      "identifier": "debugify",
+      "category": "optimization",
       "method": "modrinth",
       "alternatives": []
     },
@@ -412,6 +388,18 @@
     {
       "identifier": "ebe",
       "category": "optimization",
+      "method": "modrinth",
+      "alternatives": []
+    },
+    {
+      "identifier": "shulkerboxtooltip",
+      "category": "cheating",
+      "method": "modrinth",
+      "alternatives": []
+    },
+    {
+      "identifier": "ambientsounds",
+      "category": "useful",
       "method": "modrinth",
       "alternatives": []
     },
@@ -448,6 +436,12 @@
     {
       "identifier": "replaymod",
       "category": "useful",
+      "method": "modrinth",
+      "alternatives": []
+    },
+    {
+      "identifier": "invmove",
+      "category": "cheating",
       "method": "modrinth",
       "alternatives": []
     },
@@ -500,6 +494,12 @@
       "alternatives": []
     },
     {
+      "identifier": "dripsounds",
+      "category": "visual",
+      "method": "modrinth",
+      "alternatives": []
+    },
+    {
       "identifier": "pistorder",
       "category": "useful",
       "method": "modrinth",
@@ -508,6 +508,18 @@
     {
       "identifier": "jjelytraswap",
       "category": "cheating",
+      "method": "modrinth",
+      "alternatives": []
+    },
+    {
+      "identifier": "borderless-fullscreen",
+      "category": "useful",
+      "method": "modrinth",
+      "alternatives": []
+    },
+    {
+      "identifier": "ears",
+      "category": "visual",
       "method": "modrinth",
       "alternatives": []
     },
