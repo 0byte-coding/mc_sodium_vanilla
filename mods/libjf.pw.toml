@@ -1,13 +1,13 @@
 name = "LibJF"
-filename = "libjf-26.2.2.jar"
+filename = "libjf-26.4.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/WKwQAwke/versions/I5brbhNh/libjf-26.2.2.jar"
+url = "https://cdn.modrinth.com/data/WKwQAwke/versions/ARljqOgf/libjf-26.4.1.jar"
 hash-format = "sha512"
-hash = "83885e9d73ee54629dcb0e5f0f7ca00bf4616b1625cddb5ad0f9a650085fb7f30ccccc059e5789a9850296cb2ed3a890d1ce5c5361149d1381ada11cf7039c38"
+hash = "b51c4d238fba68029a7555a73b25cbe2cd4e244e0dfe0ff4f770bda603e77955b1bfa9f0429181ab21147dce292b6877d4091b6fa1f1df3e0c5807f9e3319bb5"
 
 [update]
 [update.modrinth]
 mod-id = "WKwQAwke"
-version = "I5brbhNh"
+version = "ARljqOgf"

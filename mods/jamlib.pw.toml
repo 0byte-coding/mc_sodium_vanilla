@@ -1,13 +1,13 @@
 name = "JamLib"
-filename = "jamlib-fabric-2.3.3-26.2.x.jar"
+filename = "jamlib-fabric-2.3.3-26.4.x.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/IYY9Siz8/versions/5DrEifxj/jamlib-fabric-2.3.3-26.2.x.jar"
+url = "https://cdn.modrinth.com/data/IYY9Siz8/versions/RZN27fIi/jamlib-fabric-2.3.3-26.4.x.jar"
 hash-format = "sha512"
-hash = "451864e5371b619b275538af4f3dce196c178d02c259194e0f11ef811f54e03802006d3f3ff52f49391630377ef26efc610e5044e98a96ce9d7cb830dfc0699d"
+hash = "dd0ea2653fb128863289d2621d36ed4683572f73dcf421647d2c127f95508f4774d58bd6663d3e893f863b839f5d88c5131cf378681fe56d28de6830ad77566f"
 
 [update]
 [update.modrinth]
 mod-id = "IYY9Siz8"
-version = "5DrEifxj"
+version = "RZN27fIi"
