@@ -1,13 +1,13 @@
 name = "MiniHUD"
-filename = "minihud-fabric-26.4.1-0.42.1.jar"
+filename = "minihud-fabric-1.16.5-0.19.0-dev.20210917.191825.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/UMxybHE8/versions/4GFB5dNX/minihud-fabric-26.4.1-0.42.1.jar"
+url = "https://cdn.modrinth.com/data/UMxybHE8/versions/fcxC5aX3/minihud-fabric-1.16.5-0.19.0-dev.20210917.191825.jar"
 hash-format = "sha512"
-hash = "91df3059d33518bffa54963a5252ea1987ad81039a5d37487eeb550a6aa2a2a1086adbf60a899018aade7bafd3530382983fb4adb56fc1576ca06cdf372580a5"
+hash = "f7705bf13c08d95b004be61fc96f5a45386c50a11eedaff8c89213a3b1c1c7fba0db8587137aa17a9175ecca7c5908b2481284789aa743657c49a44119679fdd"
 
 [update]
 [update.modrinth]
 mod-id = "UMxybHE8"
-version = "4GFB5dNX"
+version = "fcxC5aX3"
