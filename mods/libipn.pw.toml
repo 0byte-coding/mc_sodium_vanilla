@@ -1,13 +1,13 @@
 name = "libIPN"
-filename = "libIPN-fabric-26.3-6.10.0.jar"
+filename = "libIPN-fabric-26.4-6.10.0.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/onSQdWhM/versions/7tzuEWkG/libIPN-fabric-26.3-6.10.0.jar"
+url = "https://cdn.modrinth.com/data/onSQdWhM/versions/wOBBq4h9/libIPN-fabric-26.4-6.10.0.jar"
 hash-format = "sha512"
-hash = "a1e5613e49356f800c213b33c8182c86039690c49a289964dacd36353c0247c073cccb4513041a625673e1f353d2bab54525d2d38a13f759eacec77b313f6482"
+hash = "5d1c6877fcbaa95189576a2f3e21a3170a393ae550b7a038198b34b40703fee8d27860d4b39e1a41906e36e99861e84408bf4bb514c6279de15afae83b0b6d7d"
 
 [update]
 [update.modrinth]
 mod-id = "onSQdWhM"
-version = "7tzuEWkG"
+version = "wOBBq4h9"
