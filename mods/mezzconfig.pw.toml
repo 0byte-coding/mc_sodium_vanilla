@@ -1,0 +1,13 @@
+name = "MezzConfig"
+filename = "mezz_config-1.19.2-fabric-0.7.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7tEfOcA7/versions/MNJDrpnJ/mezz_config-1.19.2-fabric-0.7.6.jar"
+hash-format = "sha512"
+hash = "054c3336c278634a92ed71af993201aad0071074bf5ef63b82f0f161a43d1b7957c90c4a63ae19feb7379e1556f74a24d98d65b2c0955ffc2fe9dc8e4c61300e"
+
+[update]
+[update.modrinth]
+mod-id = "7tEfOcA7"
+version = "MNJDrpnJ"
