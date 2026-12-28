@@ -1,0 +1,13 @@
+name = "MidnightLib"
+filename = "midnightlib-fabric-1.10.1+1.21.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/codAaoxh/versions/koODI2O2/midnightlib-fabric-1.10.1%2B1.21.5.jar"
+hash-format = "sha512"
+hash = "16171c94f524a41fb99912f570461bab6c04b682f016454256612f87d1ce61778cd51f077bc405bc1876e79ec37c95d71abcc812e7056161ea82bfa7534ff78c"
+
+[update]
+[update.modrinth]
+mod-id = "codAaoxh"
+version = "koODI2O2"
