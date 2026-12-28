@@ -1,13 +1,13 @@
 name = "Papyrus Config Library"
-filename = "papyrus-1.0.0-fabric-mc1.21.jar"
+filename = "papyrus-1.0.0-fabric-mc1.21.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/LN9BxssP/versions/vvkU3dFv/papyrus-1.0.0-fabric-mc1.21.jar"
+url = "https://cdn.modrinth.com/data/LN9BxssP/versions/NwDGPlu7/papyrus-1.0.0-fabric-mc1.21.4.jar"
 hash-format = "sha512"
-hash = "48078a8b89aa5d68bc2b63c66d16447c06b615b05ab45bea7eafa66d41b608fb0eb5280b23cf693f1a39dcdb0289d0200d4be71d64b5ef0a2e7a51b17456f57e"
+hash = "eed0ce4a3a3fe7f3346034d92b8b2ae411f29f22c97d7c44b44e62c244bb4cfc31599400c01cd6cb060b70435970159145fed39639e4fe146260af682ae5d5bc"
 
 [update]
 [update.modrinth]
 mod-id = "LN9BxssP"
-version = "vvkU3dFv"
+version = "NwDGPlu7"
