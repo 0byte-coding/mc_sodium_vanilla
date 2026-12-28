@@ -131,11 +131,6 @@
       "method": "modrinth"
     },
     {
-      "identifier": "moreculling",
-      "category": "optimization",
-      "method": "modrinth"
-    },
-    {
       "identifier": "carpet",
       "category": "useful",
       "method": "modrinth"
@@ -177,11 +172,6 @@
     {
       "identifier": "chat-heads",
       "category": "visual",
-      "method": "modrinth"
-    },
-    {
-      "identifier": "krypton",
-      "category": "optimization",
       "method": "modrinth"
     },
     {
@@ -230,13 +220,13 @@
       "method": "modrinth"
     },
     {
-      "identifier": "ambientsounds",
-      "category": "useful",
+      "identifier": "badoptimizations",
+      "category": "optimization",
       "method": "modrinth"
     },
     {
-      "identifier": "badoptimizations",
-      "category": "optimization",
+      "identifier": "capes",
+      "category": "visual",
       "method": "modrinth"
     },
     {
@@ -257,11 +247,6 @@
     {
       "identifier": "lmd",
       "category": "optimization",
-      "method": "modrinth"
-    },
-    {
-      "identifier": "invmove",
-      "category": "cheating",
       "method": "modrinth"
     },
     {
@@ -299,11 +284,6 @@
           "method": "modrinth"
         }
       ]
-    },
-    {
-      "identifier": "dripsounds",
-      "category": "visual",
-      "method": "modrinth"
     },
     {
       "identifier": "gamma-utils",
@@ -346,18 +326,8 @@
       "method": "modrinth"
     },
     {
-      "identifier": "borderless-fullscreen",
-      "category": "useful",
-      "method": "modrinth"
-    },
-    {
       "identifier": "clickthrough+",
       "category": "cheating",
-      "method": "modrinth"
-    },
-    {
-      "identifier": "ears",
-      "category": "visual",
       "method": "modrinth"
     },
     {
@@ -395,6 +365,12 @@
       ]
     },
     {
+      "identifier": "moreculling",
+      "category": "optimization",
+      "method": "modrinth",
+      "alternatives": []
+    },
+    {
       "identifier": "memoryleakfix",
       "category": "optimization",
       "method": "modrinth",
@@ -413,6 +389,12 @@
       "alternatives": []
     },
     {
+      "identifier": "krypton",
+      "category": "optimization",
+      "method": "modrinth",
+      "alternatives": []
+    },
+    {
       "identifier": "betterf3",
       "category": "visual",
       "method": "modrinth",
@@ -425,14 +407,14 @@
       "alternatives": []
     },
     {
-      "identifier": "yosbr",
+      "identifier": "ambientsounds",
       "category": "useful",
       "method": "modrinth",
       "alternatives": []
     },
     {
-      "identifier": "capes",
-      "category": "visual",
+      "identifier": "yosbr",
+      "category": "useful",
       "method": "modrinth",
       "alternatives": []
     },
@@ -457,6 +439,12 @@
     {
       "identifier": "replaymod",
       "category": "useful",
+      "method": "modrinth",
+      "alternatives": []
+    },
+    {
+      "identifier": "invmove",
+      "category": "cheating",
       "method": "modrinth",
       "alternatives": []
     },
@@ -509,6 +497,12 @@
       "alternatives": []
     },
     {
+      "identifier": "dripsounds",
+      "category": "visual",
+      "method": "modrinth",
+      "alternatives": []
+    },
+    {
       "identifier": "pistorder",
       "category": "useful",
       "method": "modrinth",
@@ -517,6 +511,18 @@
     {
       "identifier": "jjelytraswap",
       "category": "cheating",
+      "method": "modrinth",
+      "alternatives": []
+    },
+    {
+      "identifier": "borderless-fullscreen",
+      "category": "useful",
+      "method": "modrinth",
+      "alternatives": []
+    },
+    {
+      "identifier": "ears",
+      "category": "visual",
       "method": "modrinth",
       "alternatives": []
     }
