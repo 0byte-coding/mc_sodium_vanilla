@@ -1,13 +1,13 @@
 name = "Dynamic Crosshair"
-filename = "dynamiccrosshair-9.16+26.4-fabric.jar"
+filename = "dynamiccrosshair-5.0+1.18.2-fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/ZcR9weSm/versions/k4hDkApQ/dynamiccrosshair-9.16%2B26.4-fabric.jar"
+url = "https://cdn.modrinth.com/data/ZcR9weSm/versions/aT7BTmm2/dynamiccrosshair-5.0%2B1.18.2-fabric.jar"
 hash-format = "sha512"
-hash = "b26e4cf947f480ecb5edd58c949fd2d88200d0b2035bb6bd0ee311bffa5e7b78b8fec26afece2c3f2abd3404ab165d5d729e14d06fea1a38bf30c6e9c1736e36"
+hash = "6549f6109c43f02786f4cd3052f85ca02aaf1edf9af2d7a90308f7fbefac0d54b30867761f34204fc63735979afbcefc8af725cabfba0155fa34bc8b4bbe5236"
 
 [update]
 [update.modrinth]
 mod-id = "ZcR9weSm"
-version = "k4hDkApQ"
+version = "aT7BTmm2"
