@@ -1,13 +1,13 @@
 name = "Litematica"
-filename = "litematica-fabric-26.2-0.28.10.jar"
+filename = "litematica-fabric-26.3-0.29.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/bEpr0Arc/versions/QI9vZmCq/litematica-fabric-26.2-0.28.10.jar"
+url = "https://cdn.modrinth.com/data/bEpr0Arc/versions/1x4fInAx/litematica-fabric-26.3-0.29.3.jar"
 hash-format = "sha512"
-hash = "aa72014144e9ec0be16e26dcd9241a3f5fd832031451761e75c684dbe02eb214eb6a1ac0008637ef8871d3226facf7de81f19ac2cd4e198402246d7815cfab89"
+hash = "301955e10e3abbe68cb730986d839feaa3e038b58ab7e07786de0b7d9dc0b29fcea78c22973c14af000f2d9b3643eb16c7e20a2ca639ebe36bd4c17b0274fb9e"
 
 [update]
 [update.modrinth]
 mod-id = "bEpr0Arc"
-version = "QI9vZmCq"
+version = "1x4fInAx"
