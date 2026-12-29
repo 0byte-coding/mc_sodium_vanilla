@@ -1,13 +1,13 @@
 name = "Particle Rain"
-filename = "particlerain-4.0.5+26.4-fabric.jar"
+filename = "particlerain-4.0.5+1.20.1-fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/nrikgvxm/versions/No8SC7HR/particlerain-4.0.5%2B26.4-fabric.jar"
+url = "https://cdn.modrinth.com/data/nrikgvxm/versions/5y4iCKXf/particlerain-4.0.5%2B1.20.1-fabric.jar"
 hash-format = "sha512"
-hash = "9558072ff8458467fcfbb61bb4b8ca26a1665ff3a93a56c9c45f09fe9e55a7acfa35a9bd1f45bf0480618fb07767d5f62b72005aa9fe65409c14e90e1b92f8c0"
+hash = "5c64cd8a7b2c1413b1d6b3039b8b78290d0017fa9e575078b2a8a115d5dd06caddb74d14992ab31da65471eb20ef34c134dc71e9198c46d56e4c9f590e5e1132"
 
 [update]
 [update.modrinth]
 mod-id = "nrikgvxm"
-version = "No8SC7HR"
+version = "5y4iCKXf"
