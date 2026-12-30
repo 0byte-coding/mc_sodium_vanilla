@@ -1,13 +1,13 @@
 name = "ImmediatelyFast"
-filename = "ImmediatelyFast-Fabric-1.18.1+26.4.1.jar"
+filename = "ImmediatelyFast-Fabric-1.5.7+1.20.4.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/5ZwdcRci/versions/kzVmBemv/ImmediatelyFast-Fabric-1.18.1%2B26.4.1.jar"
+url = "https://cdn.modrinth.com/data/5ZwdcRci/versions/m9DLVqQ4/ImmediatelyFast-Fabric-1.5.7%2B1.20.4.jar"
 hash-format = "sha512"
-hash = "8de058548547338b3a6f5ca79c2c7bb342df4397d370ec54208c9a43847200ba41bef22cba91cc1fbfc0f26b66ca201c3822442da1c6535a8bb13b5f8c978b6c"
+hash = "0fcc74a30a650255696172f3d45aa2be1370febb20aa629a67345bb53c2da191aead4a50f493091ff01e816c080f926749de962e612634ba03b717711705128d"
 
 [update]
 [update.modrinth]
 mod-id = "5ZwdcRci"
-version = "kzVmBemv"
+version = "m9DLVqQ4"

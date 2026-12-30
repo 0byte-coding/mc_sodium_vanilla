@@ -1,13 +1,13 @@
 name = "Remove Reloading Screen"
-filename = "rrls-5.3.0+mc.26.4.1.jar"
+filename = "Rrls-3.2.0-1.20.1-fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/ZP7xHXtw/versions/GUKfzL0X/rrls-5.3.0%2Bmc.26.4.1.jar"
+url = "https://cdn.modrinth.com/data/ZP7xHXtw/versions/FYj53ir3/Rrls-3.2.0-1.20.1-fabric.jar"
 hash-format = "sha512"
-hash = "04f8dfc82fc546835fd1b7d7ef41cf5748268ab29c9111acbf52c131c7fdcfc5a9ab333caf59c3c9f4ba98b38702b55273651ccba7c9bf3b084634737c5af732"
+hash = "9036179cb649be7ae686f3ed63665b641c6983f707a62ceef943c916df66750eb45de29c56ad40245d89c6a06116dde00cf0a8e4b58317f2aa4df51ad8770a35"
 
 [update]
 [update.modrinth]
 mod-id = "ZP7xHXtw"
-version = "GUKfzL0X"
+version = "FYj53ir3"
