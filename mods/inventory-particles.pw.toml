@@ -1,13 +1,13 @@
 name = "Inventory Particles"
-filename = "InventoryParticles-1.2.1+1.21.3.jar"
+filename = "InventoryParticles-2.4.0+1.21.5+fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/XYnKrsxH/versions/N6XnUWLq/InventoryParticles-1.2.1%2B1.21.3.jar"
+url = "https://cdn.modrinth.com/data/XYnKrsxH/versions/bqwEFlbb/InventoryParticles-2.4.0%2B1.21.5%2Bfabric.jar"
 hash-format = "sha512"
-hash = "cf2d5a5738175e9075238d3208360983da6ad11d78cefaa9da221b524d7936affe262ebb34b5a38ce097814ebc316c2fd68f2e9f0627fc042fa658474f15a6e1"
+hash = "4500c14aaa616aff79c2aae0e5be6f024e4391d39309b7b5e8beee15263c3755645566b93b2bf51c89511234a4914df5293cbf5ae85ab680ac3ddff68df1abf3"
 
 [update]
 [update.modrinth]
 mod-id = "XYnKrsxH"
-version = "N6XnUWLq"
+version = "bqwEFlbb"

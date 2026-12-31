@@ -52,7 +52,7 @@ The modpack installs all available mods from the list defined below for the spec
 - [x] [Krypton](https://modrinth.com/mod/krypton)
 - [x] [Debugify](https://modrinth.com/mod/debugify)
 - [x] [Clumps](https://modrinth.com/mod/clumps)
-- [x] [Enhanced Block Entities](https://modrinth.com/mod/ebe)
+- [ ] [Enhanced Block Entities](https://modrinth.com/mod/ebe)
 - [x] [Concurrent Chunk Management Engine (Fabric)](https://modrinth.com/mod/c2me-fabric)
 - [x] [BadOptimizations](https://modrinth.com/mod/badoptimizations)
 - [ ] [LazyDFU](https://modrinth.com/mod/lazydfu)
@@ -89,7 +89,9 @@ The modpack installs all available mods from the list defined below for the spec
 - [ ] [Show Me Your Skin!](https://modrinth.com/mod/show-me-your-skin)
 - [x] [Highlight](https://modrinth.com/mod/highlight)
 - [x] [Cave Dust](https://modrinth.com/mod/cave-dust)
-- [x] [Particular ✨](https://modrinth.com/mod/particular)
+- [ ] [Particular ✨](https://modrinth.com/mod/particular)
+  - **Alternatives:**
+    - [x] [Particular ✨ Reforged](https://modrinth.com/mod/particular-reforged)
 - [x] [Drip Sounds](https://modrinth.com/mod/dripsounds)
 - [x] [Female Gender Mod](https://modrinth.com/mod/female-gender)
 - [x] [3D Skin Layers](https://modrinth.com/mod/3dskinlayers)
@@ -97,7 +99,7 @@ The modpack installs all available mods from the list defined below for the spec
 - [x] [Simple Armor Hud](https://modrinth.com/mod/simple-armor-hud)
 - [x] [Inventory Particles](https://modrinth.com/mod/inventory-particles)
 - [x] [Real Arrow Tip](https://modrinth.com/mod/real-arrow-tip)
-- [ ] [Ears](https://modrinth.com/mod/ears)
+- [x] [Ears](https://modrinth.com/mod/ears)
 - [x] [Signed Paintings](https://modrinth.com/mod/signed-paintings)
 
 #### Useful
@@ -116,7 +118,7 @@ The modpack installs all available mods from the list defined below for the spec
 - [x] [Remove Reloading Screen](https://modrinth.com/mod/rrls)
 - [x] [ReplayMod](https://modrinth.com/mod/replaymod)
 - [x] [Sounds](https://modrinth.com/mod/sound)
-- [ ] [Not Enough Crashes](https://modrinth.com/mod/notenoughcrashes)
+- [x] [Not Enough Crashes](https://modrinth.com/mod/notenoughcrashes)
 - [x] [Pistorder](https://modrinth.com/mod/pistorder)
 - [x] [Respackopts](https://modrinth.com/mod/respackopts)
 - [x] [Borderless Fullscreen](https://modrinth.com/mod/borderless-fullscreen)
@@ -129,7 +131,10 @@ The modpack installs all available mods from the list defined below for the spec
 - [x] [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map)
 - [x] [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap)
 - [x] [Freecam](https://modrinth.com/mod/freecam)
-- [x] [Chest Tracker](https://modrinth.com/mod/chest-tracker)
+- [ ] [Chest Tracker](https://modrinth.com/mod/chest-tracker)
+  - **Alternatives:**
+    - [x] [Chest Tracker (Unofficial port)](https://modrinth.com/mod/chest-tracker-port)
+    - [ ] [Chest Search Bar](https://modrinth.com/mod/chest-search-bar)
 - [ ] [Just Enough Items (JEI)](https://modrinth.com/mod/jei)
   - **Alternatives:**
     - [x] [Roughly Enough Items (REI)](https://modrinth.com/mod/rei)
@@ -139,7 +144,7 @@ The modpack installs all available mods from the list defined below for the spec
 - [x] [Shulker Box Tooltip](https://modrinth.com/mod/shulkerboxtooltip)
 - [x] [InvMove](https://modrinth.com/mod/invmove)
 - [x] [Cut Through](https://modrinth.com/mod/cut-through)
-- [x] [What Are They Up To (Watut)](https://modrinth.com/mod/what-are-they-up-to)
+- [ ] [What Are They Up To (Watut)](https://modrinth.com/mod/what-are-they-up-to)
 - [x] [RightClickHarvest](https://modrinth.com/mod/rightclickharvest)
 - [x] [Gamma Utils (Fullbright)](https://modrinth.com/mod/gamma-utils)
 - [x] [JJElytraSwap](https://modrinth.com/mod/jjelytraswap)

@@ -1,13 +1,13 @@
 name = "In-Game Account Switcher"
-filename = "IAS-9.0.8+1.21.3-fabric.jar"
+filename = "IAS-9.0.8+1.21.5-fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/cudtvDnd/versions/FUOvfZw4/IAS-9.0.8%2B1.21.3-fabric.jar"
+url = "https://cdn.modrinth.com/data/cudtvDnd/versions/44wmEU97/IAS-9.0.8%2B1.21.5-fabric.jar"
 hash-format = "sha512"
-hash = "07509db3d78d3ce512eb71247d6b1e825bddc650e7d1631354c67de17fe12490dd30bd1296e2b57a9e3b1b147e8b636256941a4df699c92455ac06ecf668be63"
+hash = "285302e05f32f26e919c79b93c376ef5ec02e191d7ed23c45dd58b6bbcaadaa60da59adf6611f23d65a98908e62b9b7475d6c84fea1e9f326cbb18ec4ab40c89"
 
 [update]
 [update.modrinth]
 mod-id = "cudtvDnd"
-version = "FUOvfZw4"
+version = "44wmEU97"
