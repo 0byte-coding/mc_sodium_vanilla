@@ -6,8 +6,8 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "217d97dc0bd467fe6e5ae79be9d0a628613828b215cadfc9bfbbd9b5c74417ff"
+hash = "7cdf0a37422c00d9c3fb919d6df45597d99c60d0c74a0d295139fb01a6979865"
 
 [versions]
 fabric = "0.20.1"
-minecraft = "1.21.5"
+minecraft = "1.21.6"
