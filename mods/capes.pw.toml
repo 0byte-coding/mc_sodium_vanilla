@@ -1,13 +1,13 @@
 name = "Capes"
-filename = "capes-1.5.10+26.4.1.jar"
+filename = "capes-1.5.4+1.21-fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/89Wsn8GD/versions/wVJdvBtp/capes-1.5.10%2B26.4.1.jar"
+url = "https://cdn.modrinth.com/data/89Wsn8GD/versions/6SzVPVR4/capes-1.5.4%2B1.21-fabric.jar"
 hash-format = "sha512"
-hash = "03f2599fddca0dbae9e0d79c5490de8357ca16473a33aad7da403b8d78775cfa8292b7735a1af5414904d32c6da5578639d1b8b0f0ab8463b2576e1876d67805"
+hash = "8cd91182feec18a41412d6a8ad5311f730d881c30959aeb80eddf993c7930200758d0f4f1676dcbced7d315c124a0c02137f997c998a4912dd1a10a6a33664af"
 
 [update]
 [update.modrinth]
 mod-id = "89Wsn8GD"
-version = "wVJdvBtp"
+version = "6SzVPVR4"
