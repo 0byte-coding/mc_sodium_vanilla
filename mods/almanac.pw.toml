@@ -1,13 +1,13 @@
 name = "Almanac"
-filename = "almanac-fabric-26.4-1.26.11.1.jar"
+filename = "almanac-fabric-1.20.1-1.26.11.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Gi02250Z/versions/g3nwLZUy/almanac-fabric-26.4-1.26.11.1.jar"
+url = "https://cdn.modrinth.com/data/Gi02250Z/versions/jrx4zGVm/almanac-fabric-1.20.1-1.26.11.1.jar"
 hash-format = "sha512"
-hash = "56621534c3763dc5b44c94d6b68a92b163378f86d573a86387afa0a843ead06590f8691a904f02a4522d78ebc811f3808859a33723051e10ef3db2cf97c59485"
+hash = "5f65376d0dbee1c293c152aa77cac9edc7132b1b435d004d02001da13c2accfe6f07d3d83f04c1b843ab95b88984d6825310658185cfd65f826668a4955e4871"
 
 [update]
 [update.modrinth]
 mod-id = "Gi02250Z"
-version = "g3nwLZUy"
+version = "jrx4zGVm"
